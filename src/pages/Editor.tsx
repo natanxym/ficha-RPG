@@ -81,9 +81,9 @@ export default function Editor({
         style={{
           marginBottom: 16,
           padding: 12,
-          border: `1px solid ${saldo < 0 ? '#a00' : '#333'}`,
+          border: `2px solid ${saldo < 0 ? '#a00' : ''}`,
           borderRadius: 4,
-          background: saldo < 0 ? '#ffeaea' : '#f0f0f0',
+          background: saldo < 0 ? '#ffeaea' : '',
         }}
       >
         <strong>Pontos usados:</strong> {somaAtributos} / {ORCAMENTO_MAX}&nbsp;|&nbsp;
@@ -96,7 +96,7 @@ export default function Editor({
           style={{
             marginBottom: 16,
             padding: 12,
-            border: '1px solid #a00',
+            border: '2px solid #a00',
             borderRadius: 4,
             background: '#fdecea',
             color: '#a00',
@@ -127,55 +127,58 @@ export default function Editor({
           onChange={(e) => atualizarCampo('classe', e.target.value)}
         />
 
-        <h2>Atributos</h2>
+        <div>
+          <h2>Atributos</h2>
 
-        <label>Força</label>
-        <input
-          type="number"
-          min={ATRIBUTO_MIN}
-          max={ATRIBUTO_MAX}
-          step="1"
-          value={ficha.forca}
-          onChange={(e) =>
-            atualizarCampo('forca', Number(e.target.value) || 0)
-          }
-        />
+          <label>Força</label>
+          <input
+            type="number"
+            min={ATRIBUTO_MIN}
+            max={ATRIBUTO_MAX}
+            step="1"
+            value={ficha.forca}
+            onChange={(e) =>
+              atualizarCampo('forca', Number(e.target.value) || 0)
+            }
+          />
 
-        <label>Agilidade</label>
-        <input
-          type="number"
-          min={ATRIBUTO_MIN}
-          max={ATRIBUTO_MAX}
-          step="1"
-          value={ficha.agilidade}
-          onChange={(e) =>
-            atualizarCampo('agilidade', Number(e.target.value) || 0)
-          }
-        />
+          <label>Agilidade</label>
+          <input
+            type="number"
+            min={ATRIBUTO_MIN}
+            max={ATRIBUTO_MAX}
+            step="1"
+            value={ficha.agilidade}
+            onChange={(e) =>
+              atualizarCampo('agilidade', Number(e.target.value) || 0)
+            }
+          />
 
-        <label>Intelecto</label>
-        <input
-          type="number"
-          min={ATRIBUTO_MIN}
-          max={ATRIBUTO_MAX}
-          step="1"
-          value={ficha.intelecto}
-          onChange={(e) =>
-            atualizarCampo('intelecto', Number(e.target.value) || 0)
-          }
-        />
+          <label>Intelecto</label>
+          <input
+            type="number"
+            min={ATRIBUTO_MIN}
+            max={ATRIBUTO_MAX}
+            step="1"
+            value={ficha.intelecto}
+            onChange={(e) =>
+              atualizarCampo('intelecto', Number(e.target.value) || 0)
+            }
+          />
 
-        <label>Vigor</label>
-        <input
-          type="number"
-          min={ATRIBUTO_MIN}
-          max={ATRIBUTO_MAX}
-          step="1"
-          value={ficha.vigor}
-          onChange={(e) =>
-            atualizarCampo('vigor', Number(e.target.value) || 0)
-          }
-        />
+          <label>Vigor</label>
+          <input
+            type="number"
+            min={ATRIBUTO_MIN}
+            max={ATRIBUTO_MAX}
+            step="1"
+            value={ficha.vigor}
+            onChange={(e) =>
+              atualizarCampo('vigor', Number(e.target.value) || 0)
+            }
+          />
+        </div>
+        
 
         <div style={{ marginTop: 20, display: 'flex', gap: 8 }}>
           <button type="submit" disabled={!valido}>
