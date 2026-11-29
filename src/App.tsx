@@ -27,7 +27,6 @@ export default function App() {
 
         {pagina === 'editor' && (
           <Editor
-            fichas={fichas}
             salvar={salvar}
             novaFicha={novaFicha}
             setPagina={setPagina}
