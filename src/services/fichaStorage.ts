@@ -17,16 +17,9 @@ export function salvarFicha(ficha: Ficha): void {
   const fichas = listarFichas();
   const existente = fichas.findIndex((f) => f.id === ficha.id);
 
-  const atualizada: Ficha = {
-    ...ficha,
-    dataAtualizacao: new Date().toISOString(),
-    dataCriacao:
-      existente >= 0 ? fichas[existente].dataCriacao : new Date().toISOString(),
-  };
-
   const novaLista = existente >= 0
-    ? fichas.map((f, i) => (i === existente ? atualizada : f))
-    : [...fichas, atualizada];
+    ? fichas.map((f, i) => (i === existente ? ficha : f))
+    : [...fichas, ficha];
 
   localStorage.setItem(STORAGE_KEY, JSON.stringify(novaLista));
 }

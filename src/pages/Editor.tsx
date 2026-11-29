@@ -6,14 +6,12 @@ const ATRIBUTO_MIN = 0;
 const ATRIBUTO_MAX = 5;
 
 export default function Editor({
-  fichas,
   salvar,
   novaFicha,
   setPagina,
   setFichaAberta,
   fichaInicial,
 }: {
-  fichas: Ficha[];
   salvar: (ficha: Ficha) => void;
   novaFicha: () => Ficha;
   setPagina: (p: 'home' | 'editor' | 'ficha') => void;
