@@ -1,0 +1,155 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg-color: #f3ddbb;
+  --border-color: #6d4005;
+  --card-bg-color: #FAEBD7;
+  --hover-color: #dfbb8c;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: var(--bg-color);
+  color: var(--border-color);
+  line-height: 1.5;
+  margin-block: 60px;
+}
+
+.app {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+h1 {
+  font-size: 24px;
+  margin-bottom: 16px;
+}
+
+h2 {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 12px;
+  margin-bottom: 6px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+button {
+  margin-top: 16px;
+  padding: 10px 16px;
+  border: 1px solid var(--border-color);
+  background: var(--card-bg-color);
+  cursor: pointer;
+  font-size: 14px;
+  border-radius: 4px;
+}
+
+button:hover {
+  background: var(--hover-color);
+}
+
+.button-danger {
+  background: #fff;
+  color: #a00;
+  border-color: #a00;
+}
+
+.button-danger:hover {
+  background: #fdecec;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  margin-bottom: 8px;
+  background: #fff;
+}
+
+li .actions {
+  margin-top: 8px;
+  display: flex;
+  gap: 8px;
+}
+
+li .actions button {
+  padding: 6px 10px;
+  font-size: 13px;
+}
+
+.card {
+  display: grid;
+  gap: 20px;
+  border: 4px solid var(--border-color);
+  border-radius: 8px;
+  padding: 20px;
+  background: var(--card-bg-color);
+}
+
+.card h2 {
+  border-bottom: 2px solid #333;
+  padding-bottom: 8px;
+  margin-bottom: 16px;
+}
+
+.card button {
+  color: var(--border-color);
+  background: var(--card-bg-color);
+  border: 2px solid var(--border-color);
+  font-weight: 800;
+}
+
+.card button:hover {
+  background: var(--hover-color);
+}
+
+.atributos {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.atributo {
+  margin-top: 8px;
+  border: 2px solid #999;
+  padding: 8px;
+  border-radius: 4px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.atributo .valor {
+  font-size: 18px;
+  font-weight: 700;
+  margin-top: 4px;
+}
+
+.empty {
+  text-align: center;
+  color: #666;
+  padding: 40px;
+}
