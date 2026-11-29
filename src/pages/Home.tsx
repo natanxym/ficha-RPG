@@ -54,6 +54,15 @@ export default function Home({
                       Editar
                     </button>
                     <button
+                      onClick={() => {
+                        setFichaAberta(ficha);
+                        setPagina('ficha');
+                        setTimeout(() => window.print(), 300);
+                      }}
+                    >
+                      Exportar PDF
+                    </button>
+                    <button
                       className="button-danger"
                       onClick={() => {
                         if (window.confirm('Deseja excluir esta ficha?')) {

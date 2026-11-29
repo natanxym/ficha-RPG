@@ -153,8 +153,50 @@ li .actions button {
   margin-top: 4px;
 }
 
-.empty {
-  text-align: center;
-  color: #666;
-  padding: 40px;
+@media print {
+  body {
+    background: var(--bg-color) !important;
+    color: var(--border-color) !important;
+    margin: 0 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .app {
+    max-width: none !important;
+    padding: 0 !important;
+    width: 100% !important;
+  }
+
+  button,
+  .button-danger,
+  li .actions button {
+    display: none !important;
+  }
+
+  .card {
+    border: 1px solid var(--border-color) !important;
+    box-shadow: none !important;
+    page-break-inside: avoid;
+    background: var(--card-bg-color) !important;
+    color: var(--border-color) !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .atributo {
+    border: 1px solid var(--border-color) !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .atributo .valor {
+    color: var(--border-color) !important;
+  }
+
+  @page {
+    margin: 1cm;
+  }
 }
