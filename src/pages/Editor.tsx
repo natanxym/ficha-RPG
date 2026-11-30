@@ -127,7 +127,7 @@ export default function Editor({
 
         <div>
           <h2>Atributos</h2>
-
+          <p>Máximo de 5 pontos em um atributo e 10 pontos no total.</p>
           <label>Força</label>
           <input
             type="number"
