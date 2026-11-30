@@ -5,11 +5,20 @@
   font-family: "Pixelify Sans", sans-serif;
 }
 
+html {
+  font-size: 16px;
+}
+
+body {
+  overflow-x: hidden;
+}
+
 :root {
   --bg-color: #aaaaaa;
   --border-color: #6d4005;
   --card-bg-color: #faebd7;
   --hover-color: #dfbb8c;
+  --text-area-color: #fdf4e6;
 }
 
 body {
@@ -64,7 +73,7 @@ textarea {
   border-radius: 4px;
   font-size: 14px;
   color: var(--border-color);
-  background: var(--card-bg-color);
+  background: var(--text-area-color);
 }
 
 button {
@@ -73,7 +82,7 @@ button {
   margin-top: 16px;
   padding: 10px 16px;
   border: 2px solid var(--border-color);
-  background: var(--card-bg-color);
+  background: var(--text-area-color);
   color: var(--border-color);
   cursor: pointer;
   font-size: 14px;
@@ -151,6 +160,72 @@ li .actions button {
   font-size: 18px;
   font-weight: 700;
   margin-top: 4px;
+}
+
+@media (max-width: 600px) {
+  body {
+    margin-block: 20px;
+  }
+
+  .app {
+    padding: 12px;
+  }
+
+  h1 {
+    font-size: 20px;
+    margin-bottom: 12px;
+  }
+
+  h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+
+  label {
+    font-size: 13px;
+    margin-top: 10px;
+    margin-bottom: 4px;
+  }
+
+  input,
+  select,
+  textarea {
+    padding: 6px;
+    font-size: 14px;
+  }
+
+  button {
+    padding: 8px 12px;
+    font-size: 13px;
+    margin-top: 10px;
+  }
+
+  .card {
+    padding: 16px;
+  }
+
+  .atributos {
+    grid-template-columns: 1fr;
+  }
+
+  li .actions {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  li .actions button {
+    width: 100%;
+    padding: 8px;
+    font-size: 13px;
+  }
+
+  .empty {
+    padding: 20px;
+  }
+
+  .empty button {
+    width: 100%;
+  }
 }
 
 @media print {
